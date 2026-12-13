@@ -143,3 +143,75 @@ ESEURI['luceafarul'] = {
     }
   }
 };
+
+// Varianta scurtă (779 de cuvinte), după o foaie de pregătire de 1.428: rămâne tot ce se punctează.
+ESEURI['eu-nu-strivesc-corola-de-minuni-a-lumii'] = {
+  sursa: 'după o foaie de pregătire, scurtată pentru examen',
+  complet: false,
+  repere: [
+    {
+      r: 'R1', cerinta: 'evidențierea a două trăsături care permit încadrarea textului poetic studiat într-o perioadă, într-un curent cultural/literar sau într-o orientare tematică',
+      p: [
+        'Lucian Blaga este o personalitate de tip enciclopedic aparținând *perioadei interbelice*, {{poet modernist cu accente expresioniste}}. Ceea ce îl particularizează pe Blaga față de contemporanii săi este capacitatea de a-și crea propriul sistem filosofic, transpunând în lirică conceptele sale originale: cunoașterea luciferică și cunoașterea paradiziacă.',
+        'Poezia „Eu nu strivesc corola de minuni a lumii” este o *artă poetică modernă*, aparținând *modernismului*, alături de „Testament” de Tudor Arghezi și „Joc secund” de Ion Barbu. Poezia deschide volumul de debut, „Poemele luminii” (1919). Modernitatea poemului se reflectă prin faptul că, spre deosebire de artele poetice ale secolului al XIX-lea, autorul *problematizează relația dintre poet și lume* și, mai ales, dintre poet și creație: rolul poetului nu este de a descifra tainele lumii, ci de a le ocroti, {{„Eu nu strivesc corola de minuni a lumii”}}.',
+        '*Intelectualizarea emoției* constituie o trăsătură fundamentală a poeziei moderniste, potrivit teoriei lui E. Lovinescu. Poezia are un plan filozofic secundar; astfel, atitudinea poetului față de cunoaștere poate fi explicată cu ajutorul celor două concepte teoretizate în lucrarea „Cunoașterea luciferică” (1933). *Cunoașterea paradiziacă* este cunoașterea de tip rațional, care reduce misterul lumii prin intermediul logicii și al intelectului. În schimb, *cunoașterea luciferică* este bazată pe intuiție, pe imaginație, pe trăiri interioare, putând fi echivalată cu o cunoaștere de tip poetic. Optând pentru al doilea tip de cunoaștere ({{„și nu ucid / cu mintea tainele”}}), poetul își desemnează propria „cale”: adâncirea misterului și protejarea tainei prin creație.',
+        'Un alt element modernist al acestei arte poetice este *prozodia*: versurile au măsuri diferite, se anulează rima, folosindu-se versul liber, cu libertăți ritmice și cu ingambamente, prin care se exprimă sentimentul participării la misterul existențial: „căci eu iubesc / {{și flori și ochi}} și buze și morminte”.'
+      ]
+    },
+    {
+      r: 'R2', cerinta: 'comentarea a două imagini/idei poetice relevante pentru tema textului poetic studiat',
+      p: [
+        '*Tema* poeziei o reprezintă *cunoașterea*, iar ideea poetică surprinde atitudinea în fața marilor taine ale Universului, conform căreia cunoașterea lumii este posibilă numai prin iubire, prin comunicare afectivă totală.',
+        'Poezia este alcătuită din *trei secvențe poetice*: prima și ultima se află într-o relație de simetrie, iar a doua, într-o relație de opoziție cu acestea.',
+        '*Prima secvență* prezintă atitudinea poetică față de mister, exprimată prin verbele la forma negativă: „nu strivesc”, „nu ucid”. Poetul refuză cunoașterea paradiziacă, rațională („cu mintea”), care ar duce de fapt la dispariția misterului. Drumul creației pe care și-l alege este exprimat prin substantivul dublat de un adjectiv pronominal posesiv: „calea mea”. Minunile corolei sunt descrise prin patru metafore-simbol: „în flori, în ochi, pe buze ori morminte”. *Florile* sugerează viața și taina înfloririi, dar și efemeritatea; *ochii* reprezintă cunoașterea și contemplarea poetică a lumii; *buzele* sugerează iubirea, dar și rostirea poetică, prin cuvânt; *mormintele* simbolizează trecerea în neființă, marea taină a morții. {{Astfel, imaginea corolei este relevantă pentru tema cunoașterii: lumea este un ansamblu de taine pe care poetul nu le distruge, ci le ocrotește.}}',
+        '*A doua secvență* este construită pe relația de opoziție dintre opțiunea poetului și cea a altor creatori, care semnifică antiteza dintre cunoașterea paradiziacă și cea luciferică. Diferența este redată prin pronumele personal „eu”, adjectivul pronominal posesiv „mea” și pronumele nehotărât „altora”, prin conjuncția adversativă „dar” și prin verbe antitetice: „Lumina altora / sugrumă vraja nepătrunsului ascuns”, în timp ce „eu cu lumina mea {{sporesc}} a lumii taină”. *Lumina*, metafora centrală a volumului „Poemele luminii”, simbolizează cunoașterea. Comparația „{{și-ntocmai}} cum cu razele ei albe luna / nu micșorează{{, ci}} tremurătoare / mărește și mai tare taina nopții” sugerează că poetul, prin cunoașterea luciferică, nu lămurește misterul, ci îl adâncește.',
+        '*Ultima secvență*, aflată în relație de simetrie cu prima, are un rol concluziv, marcat de conjuncția „căci”: „căci eu iubesc / și flori și ochi și buze și morminte”. Atitudinea poetică izvorăște din iubire, care devine un instrument de cunoaștere a tainelor lumii.'
+      ]
+    },
+    {
+      r: 'R3', cerinta: 'analiza a două elemente de compoziție și de limbaj, semnificative pentru textul poetic ales (de exemplu: titlu, incipit, relații de opoziție și de simetrie, motive poetice, figuri semantice, elemente de prozodie etc.)',
+      p: [
+        '*Titlul* include o metaforă revelatorie, „corola de minuni a lumii”, care semnifică ideea cunoașterii luciferice, fiind relevantă în susținerea temei. Corola este imaginea perfecțiunii, a absolutului, prin ideea de cerc, de întreg, și semnifică misterele universale, iar rolul poetului este de a adânci taina.',
+        '*Incipitul* reia titlul poeziei, aflându-se într-o relație de simetrie cu versurile care încheie arta poetică: „Eu nu strivesc corola de minuni a lumii [...] căci eu iubesc / și flori și ochi și buze și morminte”. Încă din primul vers se subliniază poziția poetului în legătură cu misterele lumii, pe care refuză să le cunoască în mod rațional, fapt exprimat prin verbul la forma negativă „nu strivesc”{{; de aceea, incipitul este relevant pentru tema cunoașterii}}. Ideea se menține pe parcursul poeziei prin alte verbe semnificative: „nu ucid”, „sporesc”, „îmbogățesc”, „iubesc”.',
+        'În concluzie, poezia „Eu nu strivesc corola de minuni a lumii” de Lucian Blaga ilustrează direcția modernistă prin atitudinea poetică în fața marilor taine ale universului, prin raportul eu–lume, prin problematica abordată și prin cultivarea formelor prozodice moderne.'
+      ]
+    }
+  ],
+  corecturi: [
+    ['„deschizând calea noii mișcări literare moderniste promovate de E. Lovinescu”', '„poet modernist cu accente expresioniste”', 'Blaga n-a făcut parte din cercul lui Lovinescu; e legat de expresionism și de revista „Gândirea”'],
+    ['„căci eu iubesc / și ochi și flori și buze și morminte”', '„căci eu iubesc / și flori și ochi și buze și morminte”', 'ordinea din poezie (mai jos, pe foaie, citatul apare corect)'],
+    ['„sugrumă” versus „sporește”', '„eu cu lumina mea sporesc a lumii taină”', 'în poezie verbul e la persoana I: „sporesc”'],
+    ['„și-n tocmai cum … nu micșorează ci”', '„și-ntocmai cum … nu micșorează, ci”', 'forma din poezie, cu virgula înainte de „ci”'],
+    ['(nu era pe foaie)', '„și nu ucid / cu mintea tainele”', 'dovadă din text pentru trăsătura 1; pe foaie era explicată doar prin filosofia lui Blaga'],
+    ['(nu era pe foaie)', '„Astfel, imaginea corolei este relevantă pentru tema cunoașterii…”', 'baremul cere imagini „relevante pentru tema textului”; legătura trebuie spusă'],
+    ['(nu era pe foaie)', '„de aceea, incipitul este relevant pentru tema cunoașterii”', 'fără relevanță, elementul ia 2 p în loc de 3'],
+    ['„rolul poetului nu este de a descifra tainele lumii, ci de a le potența…”', '„… ci de a le ocroti, «Eu nu strivesc corola de minuni a lumii»”', 'a treia trăsătură primește și ea un vers ca dovadă']
+  ],
+  observatii: [
+    'Pe foaie, eseul avea 1.428 de cuvinte. Am scos ce nu are rând în barem: teoria generală despre arta poetică modernă, citatul din „Pietre pentru templul meu”, mărcile subiectivității, a treia serie de cuvinte-simbol („largi fiori”, „sfânt mister” etc.) și citatele din Gilbert Durand și Mircea Scarlat. Frazele rămase sunt cele de pe foaie, unele scurtate.',
+    'Punctuația e corectată: virgulă înainte de „ci”, punct și virgulă înainte de „astfel”, fără virgulă între subiect și predicat. Titlurile reperelor („R1 –”, „R2 –”) nu se scriu la examen.'
+  ],
+  examen: {
+    plan: 'Varianta scurtă: *779 de cuvinte* în loc de 1.428, cu același punctaj la conținut. Se scrie toată, în ordine.',
+    deCe: [
+      'Are *trei* trăsături ale modernismului; corectorul le alege pe cele mai bune două, deci ai o rezervă dacă una e considerată slab dovedită.',
+      'Fiecare imagine e legată explicit de tema cunoașterii, iar incipitul își spune relevanța: exact formulările pe care le punctează baremul.',
+      'Finalul (iubirea ca instrument de cunoaștere) dovedește ideea poetică de la temă și ține logica eseului.'
+    ],
+    par: {
+      'R1.1': ['perioada interbelică, modernism', '+2'],
+      'R1.2': ['curentul + trăsătura de rezervă: relația poet–creație', ''],
+      'R1.3': ['trăsătura 1: intelectualizarea emoției, cu vers', '+2'],
+      'R1.4': ['trăsătura 2: prozodia modernă, cu vers', '+2'],
+      'R2.1': ['tema: cunoașterea', '+2'],
+      'R2.2': ['compoziția: trei secvențe', ''],
+      'R2.3': ['imaginea 1 · corola, legată de temă', '+2'],
+      'R2.4': ['imaginea 2 · lumina mea / lumina altora', '+2'],
+      'R2.5': ['finalul: dovedește ideea poetică', ''],
+      'R3.1': ['elementul 1: titlul, cu relevanța lui', '+3'],
+      'R3.2': ['elementul 2: incipitul, cu relevanța lui', '+3'],
+      'R3.3': ['încheierea (redactare)', '+1']
+    },
+    skip: {}
+  }
+};

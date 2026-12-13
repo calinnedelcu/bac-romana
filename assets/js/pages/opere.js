@@ -36,7 +36,7 @@
           <span class="g">${GEN[o.gen]}</span>
           <span class="t">${S.esc(o.titlu)}</span>
           <span class="a">${S.esc(o.autor)}${o.an ? ` · ${S.esc(o.an)}` : ''}</span>
-          <span class="m"><span class="chip">${S.esc(o.specie.split(/[,(]/)[0].trim())}</span>${window.ESEURI && window.ESEURI[o.id] ? ' <span class="chip ok">eseu complet</span>' : ''}</span>
+          <span class="m"><span class="chip">${S.esc(o.specie.split(/[,(]/)[0].trim())}</span>${window.ESEURI && window.ESEURI[o.id] ? ` <span class="chip ok">${window.ESEURI[o.id].complet === false ? 'eseu de examen' : 'eseu complet'}</span>` : ''}</span>
         </a>`).join('')}
       </div>
       ${ops.length ? '' : S.callout('info', '<p>Fișele se încarcă din fișierele de date. Dacă vezi mesajul acesta, lipsește un fișier din <code>assets/js/data</code>.</p>')}
@@ -134,7 +134,7 @@
     const bar = (keys, scope, t) => (S.audio ? S.audio.bar(id, keys, scope, t) : '');
     const allKeys = e.repere.flatMap((r) => r.p.map((_, i) => `${r.r}.${i + 1}`));
     const full = e.repere.map((r) => `${head(r)}<div class="essay">${r.p.map((x, i) => para(`${r.r}.${i + 1}`, x)).join('')}</div>`).join('');
-    const intro = `<p><strong>Eseul complet, pe cele trei repere</strong>, din materialele de la clasă. Are ${words} de cuvinte. Baremul punctează câte două lucruri pe fiecare reper: două trăsături, două imagini, două elemente de compoziție sau de limbaj.</p>`;
+    const intro = `<p><strong>Eseul complet, pe cele trei repere</strong>, ${e.sursa || 'din materialele de la clasă'}. Are ${words} de cuvinte. Baremul punctează câte două lucruri pe fiecare reper: două trăsături, două imagini, două elemente de compoziție sau de limbaj.</p>`;
     const learn = { label: 'Învață textul', html: S.learn ? S.learn.html(id) : '' };
     if (!e.examen) return `${corr}${S.tabs([{ label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }, learn])}`;
 
@@ -160,7 +160,8 @@
       }).join('')}`;
     return `${corr}${S.tabs([
       { label: 'Varianta de examen', html: examHtml },
-      { label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full },
+      // complet: false = pe site e doar varianta de examen (textul întreg n-ar aduce nimic în plus)
+      ...(e.complet === false ? [] : [{ label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }]),
       learn
     ])}`;
   }
@@ -176,7 +177,7 @@
     const recall = S.store.get('recall', false);
     const tabs = [{ label: 'Particularități', html: partTab(o) }];
     const es = window.ESEURI && window.ESEURI[o.id];
-    if (es) tabs.push({ label: 'Eseul complet', html: eseuTab(es, o.id) });
+    if (es) tabs.push({ label: es.complet === false ? 'Eseul de examen' : 'Eseul complet', html: eseuTab(es, o.id) });
     if (o.personaje && o.personaje.length) tabs.push({ label: 'Personaje', html: persTab(o) });
     if (o.relatii && o.relatii.length) tabs.push({ label: 'Relații', html: relTab(o) });
     if (o.citate && o.citate.length) tabs.push({ label: 'Citate', html: quotesTab(o) });
