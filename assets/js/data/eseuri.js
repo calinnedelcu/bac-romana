@@ -285,3 +285,106 @@ ESEURI['eu-nu-strivesc-corola-de-minuni-a-lumii'] = {
     }
   }
 };
+
+ESEURI['testament'] = {
+  repere: [
+    {
+      r: 'R1', cerinta: 'evidențierea a două trăsături care permit încadrarea textului poetic studiat într-o perioadă, într-un curent cultural/literar sau într-o orientare tematică',
+      p: [
+        'Tudor Arghezi este un poet modernist, ca L. Blaga și {{Ion Barbu}}, aparținând perioadei interbelice a literaturii române, care a revoluționat limbajul poetic, astfel încât „o idee să nască alte sute de idei”, după cum însuși poetul afirma.',
+        'Lirica argheziană ilustrează {{diversitatea}} tematică a poeziei interbelice: poetul și poezia, condiția umană, relația cu divinitatea, universul rural, natura, temnița ca infern, revolta socială, iubirea (erosul domestic, erosul neînțeles), jocul, impunând și tema baudelairiană a urâtului și a creștinismului în ruină (categorii negative după {{H. Friedrich}}).',
+        'T. Arghezi impune *estetica urâtului* în literatura română, cultivă grotescul, trivialul, atrocele, monstruosul alături de grațios, tonalitățile sumbre, tragice și optimismul. El a intuit toate formulele liricii moderne: poezia vizionară, tentația absolutului, metamorfozele poeziei, ludicul, poezia universului domestic.',
+        '„Testament” apare în deschiderea volumului „Cuvinte potrivite”, {{apărut în 1927}}, și este o artă poetică structurată pe teme și motive literare care apar obsesiv în {{întreaga creație}} a lui T. Arghezi: cartea, efortul creator, tradiția și evoluția, metamorfoza materiei în spirit și a urâtului în frumos, tehnica poetică. Această artă poetică este generată de principiile estetice argheziene îndelung elaborate, principii care reflectă o profundă conștiință estetică, reflex al unei mature experiențe artistice.',
+        'Poezia aparține *direcției moderniste*, teoretizate de E. Lovinescu, pentru că impune forme noi în planul creației artistice, produce adâncirea lirismului și ambiguitatea limbajului particular, construiește metafore șocante potrivit esteticii noi, prin care elementele urâtului se transformă în frumos, prin prozodia inedită; astfel, poezia modernistă se caracterizează și prin interesul pentru definirea propriului obiect. Rolul poeziei este acela de transfigurare a oricăror aspecte ale realității, prin cuvânt și imagine artistică: „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi”. Ca poetul francez Charles Baudelaire, care a impus *estetica urâtului* în volumul „Les Fleurs du mal” („Florile răului”), Arghezi consideră că orice aspect al realității, indiferent că este frumos sau urât, grotesc sau sublim, poate constitui material poetic, situându-se astfel pe o poziție a modernității definită elocvent de Hugo Friedrich în „Structura liricii moderne”: „anormalitatea se anunță ca principiu al poeziei moderne”. Pentru T. Arghezi, poezia înseamnă efort. Ea este rodul metamorfozelor succesive ale urâtului în frumos, ale materiei în spirit și dă naștere catharsisului.',
+        'Tudor Arghezi optează pentru o *poezie modernă*, construită din strofe polimorfe, cu o prozodie inedită. Sonoritățile dure ale unui lexic colțuros, sugerând asprimea existenței și truda căutării, sunt conferite și de versificație. Poezia „Testament” este alcătuită din strofe inegale ca număr de versuri, două octave, un catren și două strofe polimorfe, are metrica între 9 și 11 silabe, rima împerecheată și ritmul variabil, situându-se și prin versificație la granița dintre tradiție și modernitate. Elementelor de prozodie canonice li se adaugă, ca element inovativ, versul liber, iar ritmul nu urmărește piciorul metric, ci gândirea poetică.'
+      ]
+    },
+    {
+      r: 'R2', cerinta: 'comentarea a două imagini/idei poetice relevante pentru tema textului poetic studiat',
+      p: [
+        '*Tema* poeziei este crezul artistic, iar creația apare în ipostaza de meșteșug, lăsată moștenire unui fiu spiritual. Textul poetic este conceput ca un monolog adresat de tată unui fiu spiritual, căruia îi este lăsată drept unică moștenire „cartea”, metonimie pentru creație/artă. Discursul liric are un caracter adresat; lirismul subiectiv se realizează prin atitudinea poetică transmisă în mod direct, iar la nivelul expresiei prin mărcile subiectivității: pronumele personale (eu, noi), verbele la persoana I și a II-a (nu-ți las), adjectivele pronominale posesive (meu) și topica afectivă.',
+        'Tema poeziei este susținută la nivel compozițional de *trei secvențe poetice*, concentrate în jurul celor trei nuclee semantice: emițătorul, referentul, arta.',
+        '*Secvența I*, a condiției creatorului, aduce în prim-plan ipostaza unui eu liric care se consideră un mesager al înțelepciunii, al valorilor morale și al viziunii străbunilor despre existență: „Al robilor cu saricile, pline / De {{osemintele}} vărsate-n mine”. Creatorul este deținătorul unui univers pe care îl transfigurează artistic. Sinecdoca „{{osemintele}}” (strămoșilor) sugerează asimilarea esențelor anterioare de către o conștiință exponențială, generatoare de esențe noi. Metafora „Robul a scris-o”, realizată prin apelul la un cuvânt arhaizant, robul, redă subordonarea poetului față de generațiile anterioare de creatori („străbunii”, „bătrânii”, „{{robilor}}”), dar și față de generațiile care îi urmează („{{fiule}}”, „Domnul”). Astfel, creatorul apare în ipostaza unui intermediar care conferă continuitate actului creator.',
+        'Altă ipostază în care se obiectivează creatorul este cea de militant social: „Durerea noastră surdă și amară / O grămădii pe-o singură vioară”. Acesta își mărturisește apartenența la o anumită categorie socială, sugerată de adjectivul pronominal posesiv „noastră”, ale cărei sentimente sunt sublimate („grămădii”) în creația sa, care are scopul de a face să rezoneze sufletele lectorilor.',
+        'Emițătorul-creator este o valoare umană recunoscută, numele său devenind un indice valoric: „un nume adunat {{pe-o carte}}”.',
+        '*Secvența a II-a*, a referentului, este {{reprezentată}} de valori materiale și spirituale, iar poetul realizează o selecție și o sinteză a lor. Valorile materiale sunt redate prin termenii {{„sapa”, „brazda”, „zdrențe”, „bube”, „mucegaiuri”, iar cele spirituale, prin „veninul”, „graiul”, „durerii”, „ocara” și „cenușa morților din vatră”}}. Prin aceste două categorii de valori, creatorul transfigurează realul pentru a realiza un cod poetic. Se construiește ideea că lumea materială se metamorfozează în dimensiune spirituală, prin intermediul poetului. În poezie, se pleacă de la o realitate dură, frustă, bolovănoasă, conturată de un limbaj poetic popular, transpus în metafore și sintagme precum sudoarea muncii, grai cu-ndemnuri pentru vite, zdrențe, venin, ocară, durere, cenușă, și se nuanțează rolul poetului de alchimist al cuvântului. Verbe ca „am ivit”, „am prefăcut”, „grămădii”, „iscat-am” susțin, pe de o parte, ideea efortului depus de artist, iar, pe de altă parte, ipostaza demiurgică a acestuia.',
+        'Tudor Arghezi, în poezia „Testament”, realizează mai multe metafore prin care desemnează dimensiunile specifice creației artistice: testament, „Dumnezeu de piatră”, „carte”, „cuvinte potrivite”. Creația reprezintă un testament în care artistul își imortalizează concepțiile, sentimentele. Metafora „Dumnezeu de piatră” sugerează că orice poezie are două atribute esențiale ale artei: eternitate („de piatră”) și sanctitate („Dumnezeu”). Creația este un bun al tuturor; odată finalizat, el nu mai aparține creatorului, ci umanității; creația constituie „prețuri noi”, deci noi repere valorice în sfera valorilor umanității. Efortul creatorului-poet se concretizează într-o carte, produs cu destinație gnoseologică pentru generațiile ulterioare; ea inițiază (își îndeplinește funcția informativă și pe cea formativă), reprezentând o treaptă în drumul umanității spre cultură. Creația presupune un cod propriu, cuvinte potrivite, pe care receptorul (fiul) trebuie să-l decodifice pentru a fi accesibil.',
+        '*Secvența a III-a*, a artei, subliniază că actul creator angajează harul și vocația creatorului, „slova de foc”, dar și efortul, meșteșugul acestuia, „slova făurită”, creatorul împărtășind o condiție sisifică de la care nu se poate abdica, fiind obligat de propria vocație de a-și împlini menirea. Produsul artistic este un hrisov, un document inestimabil care invită la evlavie, „Așaz-o cu credință căpătâi”, este cel dintâi hrisov, {{sugerându-se}} astfel valoarea de replică la actul demiurgic primordial.'
+      ]
+    },
+    {
+      r: 'R3', cerinta: 'analiza a două elemente de compoziție și de limbaj, semnificative pentru textul poetic ales (de exemplu: titlu, incipit, relații de opoziție și de simetrie, motive poetice, figuri semantice, elemente de prozodie etc.)',
+      p: [
+        '*Titlul* poeziei are o dublă semnificație: una denotativă și alta conotativă. În sens denotativ, desemnează un act juridic întocmit de o persoană prin care aceasta își exprimă dorințele ce urmează a-i fi îndeplinite după moarte. În accepție religioasă, titlul face trimitere și la cele două mari părți ale Bibliei (Noul și Vechiul Testament), în care sunt concentrate și învățăturile prorocilor și ale apostolilor adresate omenirii. Din această semnificație religioasă derivă și sensul conotativ al termenului; astfel, testamentul arghezian devine o moștenire spirituală adresată urmașilor.',
+        '*Incipitul* poeziei este solemn și are o tonalitate gravă și asertivă: „Nu-ți voi lăsa drept bunuri, după moarte, / Decât un nume adunat pe-o carte”. Substantivul carte este simbolul identității obținute prin cuvânt; astfel, poezia apare ca un bun spiritual și peren. Bunurile artistului sunt concentrate în opera sa, care devine o „treaptă” spre cunoaștere. Adverbul de negație așezat în poziție inițială susține ideea că artistul nu lasă bunuri materiale, averi strânse de-a lungul vieții, ci bunuri spirituale, cărți care închid în paginile lor „Rodul durerii de vecii întregi”. *Motivul morții*, prezent în incipit, accentuează ideea că atât creatorul, cât și urmașii săi sunt răspunzători de păstrarea valorilor conținute în carte.',
+        'În concluzie, creația poetică, în viziunea lui T. Arghezi, așa cum reiese din poezia „Testament”, este repetarea unui efort originar, este o transfigurare estetică cu rol purificator, de convertire a suferinței și a urâtului în frumos; cuvântul poetic nu suportă doar o potrivire de meșteșugar, ci o alchimie, o metamorfoză în rod.'
+      ]
+    }
+  ],
+  corecturi: [
+    ['„Ion Brabu”', '„Ion Barbu”', 'greșeală de tipar'],
+    ['„divesitatea”', '„diversitatea”', 'greșeală de tipar'],
+    ['„H. Friederich”', '„H. Friedrich”', 'criticul german Hugo Friedrich; mai jos, pe foaie, numele e scris corect'],
+    ['„apărut 1927”', '„apărut în 1927”', 'lipsea prepoziția'],
+    ['„în întreaga creația a lui”', '„în întreaga creație a lui”', '„creația” nu se acordă cu „întreaga … a lui”'],
+    ['„osemnitele” (de două ori)', '„osemintele”', 'în poezie: „De osemintele vărsate-n mine”'],
+    ['„robii”, „fiul”, „domnul”', '„robilor”, „fiule”, „Domnul”', 'formele din poezie: „Al robilor”, „Cartea mea-i, fiule”, „Robul a scris-o, Domnul o citește”'],
+    ['„un nume adunat pe o carte”', '„un nume adunat pe-o carte”', 'în poezie: „Decât un nume adunat pe-o carte”'],
+    ['„zdrențele”, „bubele”, „mucegaiurile”, „veninului”, „graiului”, „ocării”, „cenușii morților din vatră”', '„zdrențe”, „bube”, „mucegaiuri”, „veninul”, „graiul”, „ocara”, „cenușa morților din vatră”', 'între ghilimele se scrie forma din poezie'],
+    ['„reprezentata”', '„reprezentată”', 'lipsea diacritica'],
+    ['„sugrându-se”', '„sugerându-se”', 'greșeală de tipar']
+  ],
+  observatii: [
+    'Ce spune foaia despre prozodie nu se potrivește cu poezia. „Testament” nu are vers liber: aproape toate versurile rimează două câte două. Măsura e în general de 9–11 silabe, dar „Prin râpi și gropi adânci” are 6. De aceea, varianta de examen nu folosește prozodia ca trăsătură a modernismului.',
+    'Pe foaie, „robul” înseamnă „generațiile anterioare de creatori”, iar „fiul” și „Domnul”, generațiile care urmează. În poezie, strămoșii sunt țărani robi (abia acum schimbă, „întâia oară”, „Sapa-n condei”), iar „Robul a scris-o, Domnul o citește” este o antiteză între poet, urmaș al robilor, și stăpânul care îi citește cartea.',
+    'Citatele atribuite lui Arghezi („o idee să nască alte sute de idei”) și lui Hugo Friedrich nu le-am putut verifica; varianta de examen nu le folosește.',
+    'Punctuația e corectată (virgule la apoziții și înainte de „ci”, două puncte înaintea citatelor), iar titlurile sunt puse între ghilimele. Titlurile reperelor („R1 –”, „R2 –”) nu se scriu la examen.'
+  ],
+  // Varianta de examen: text propriu, rescris după eseul de mai sus; `par` = rândul din barem bifat de fiecare paragraf.
+  examen: {
+    plan: 'Varianta de examen e rescrisă pornind de la eseul de la clasă: are sub 900 de cuvinte, iar fiecare paragraf bifează un rând din barem. Se scrie toată, în ordine.',
+    deCe: [
+      'La Reperul 1 rămân două trăsături, fiecare dovedită cu versuri: *estetica urâtului* și *înnoirea limbajului*. Prozodia nu mai apare ca trăsătură, pentru că foaia o descria greșit (vezi „Ce am corectat față de foaie”).',
+      'Imaginile de la Reperul 2 sunt din strofe diferite: *cartea ca treaptă* (strofa I) și *sapa devenită condei* (strofa a III-a). Versurile despre urât rămân doar la Reperul 1, ca să nu se repete.',
+      'Al doilea element de la Reperul 3 e *finalul*, nu incipitul: incipitul e deja comentat la prima imagine, iar un vers analizat de două ori poate costa puncte.',
+      'Fiecare imagine și fiecare element se încheie cu fraza care le spune relevanța pentru temă. Fără ea, la o imagine se dă 1 punct în loc de 2, iar la un element, 2 în loc de 3.'
+    ],
+    repere: [
+      {
+        r: 'R1',
+        p: [
+          'Alături de Lucian Blaga și Ion Barbu, Tudor Arghezi este unul dintre poeții moderniști ai *perioadei interbelice*. Poezia „Testament” deschide volumul său de debut, „Cuvinte potrivite”, apărut în 1927, și este o artă poetică deoarece autorul își exprimă aici concepția despre poezie și despre rolul poetului. Textul aparține *modernismului* mai ales prin estetica urâtului și prin înnoirea limbajului poetic.',
+          'O primă trăsătură modernistă este *estetica urâtului*. Asemenea lui Charles Baudelaire, autorul volumului „Florile răului”, Arghezi consideră că orice aspect al realității, chiar și unul respingător, poate deveni material pentru poezie. Ideea este formulată direct în versurile „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi”. Bubele, mucegaiurile și noroiul, realități respingătoare, devin prin creație frumuseți și valori noi. Chiar și opera poetului, „Rodul durerii de vecii întregi”, este comparată cu „un ciorchin de negi”.',
+          'A doua trăsătură modernistă este *înnoirea limbajului poetic*. Arghezi nu se mai limitează la vocabularul consacrat al poeziei și amestecă registre foarte diferite. Apar astfel cuvinte și expresii populare („plăvani”, „pe brânci”), iar un cuvânt vechi, „hrisovul”, coexistă în același text cu un neologism, „obscure”. Prin acest amestec de registre, poezia se îndepărtează de limbajul convențional al liricii de până atunci.'
+        ]
+      },
+      {
+        r: 'R2',
+        p: [
+          '*Tema* poeziei este *creația literară*, înțeleasă ca moștenire spirituală pe care poetul o lasă urmașilor. Ideea poetică este aceea că poetul preface truda și suferința generațiilor anterioare în valoare artistică. Textul are forma unui monolog adresat unui fiu („fiule”), care îi reprezintă pe urmașii poetului și, în sens larg, pe cititori.',
+          'O primă imagine poetică relevantă pentru temă, din prima strofă, este cea a *cărții văzute ca legătură între generații*. Poetul declară că nu va lăsa urmașilor bunuri materiale, ci numai opera sa: „Nu-ți voi lăsa drept bunuri, după moarte, / Decât un nume adunat pe-o carte”. Drumul parcurs de strămoși a fost greu, „Prin râpi și gropi adânci”, iar „seara răzvrătită” sugerează o istorie a suferinței și a revoltei. Această istorie vine „De la străbunii mei până la tine”, iar cartea o leagă de viitor și îi oferă fiului un punct de sprijin, după cum arată metafora din versul „Cartea mea-i, fiule, o treaptă”. Opera poetului nu încheie drumul, iar fiul, încă „tânăr”, este așteptat să urce mai departe. Imaginea este relevantă pentru temă deoarece prezintă cartea drept singura moștenire a poetului, prin care se asigură continuitatea dintre generații.',
+          'A doua imagine poetică relevantă pentru temă, din a treia strofă, este cea a *transformării lumii țărănești în poezie*. Truda strămoșilor, „Sudoarea muncii sutelor de ani”, a pregătit o schimbare petrecută „întâia oară” în neamul poetului. În versul „Sapa-n condei și brazda-n călimară”, construit pe un paralelism, perechile sapă–condei și brazdă–călimară arată că efortul fizic al înaintașilor se preschimbă, la poet, în efortul scrisului. La fel, limbajul simplu al țăranilor este prelucrat artistic: „Din graiul lor cu-ndemnuri pentru vite / Eu am ivit cuvinte potrivite”. Verbele la persoana I („am ivit”, „Le-am prefăcut”, „Făcui”) îl prezintă pe poet drept autor al acestei prefaceri, iar sintagma „frământate mii de săptămâni” sugerează cât de îndelung au fost lucrate cuvintele. Antiteza din versul „Făcui din zdrențe muguri și coroane” opune sărăcia înaintașilor demnității pe care le-o redă poezia, iar zdrențele devin „muguri”, adică viață nouă, și „coroane”, semn de noblețe. Imaginea ilustrează tema deoarece dovedește că moștenirea lăsată de poet se naște din strădania lui de a preface graiul și viața strămoșilor în artă.'
+        ]
+      },
+      {
+        r: 'R3',
+        p: [
+          'Un prim element de compoziție și de limbaj semnificativ este *titlul*. În sens denotativ, testamentul este actul prin care cineva își lasă bunurile urmașilor. În sens conotativ, poezia însăși devine testamentul spiritual al lui Arghezi, iar bunul lăsat moștenire este cartea. Titlul trimite și la cele două părți ale Bibliei, Vechiul și Noul Testament, ceea ce conferă cărții poetului un caracter sacru, sugerat și de îndemnul de a o așeza „cu credință căpătâi”. Titlul este relevant pentru poezie deoarece anunță tema moștenirii spirituale și explică de ce poetul i se adresează unui fiu, asemenea unui părinte care își lasă ultimele sfaturi.',
+          'Al doilea element de compoziție și de limbaj semnificativ este *finalul poeziei*, construit pe perechi de termeni complementari sau opuși. Ultima strofă revine la motivul cărții („Domnița suferă în cartea mea”), prezent încă din incipit, și îl leagă de strămoșii evocați de-a lungul textului. În viziunea lui Arghezi, poezia unește „slova de foc”, metaforă a inspirației, cu „slova făurită”, metaforă a meșteșugului. Comparația „Ca fierul cald îmbrățișat în clește” sugerează că opera se naște din întâlnirea dintre focul inspirației și lucrul atent al artistului. Antiteza „Robul a scris-o, Domnul o citește” îl opune pe poet, urmaș al robilor, stăpânului care parcurge acum cartea „Făr-a cunoaște că-n adâncul ei / Zace mânia bunilor mei”, adică fără să știe că poezia ascunde revolta strămoșilor. Finalul este semnificativ pentru tema creației deoarece arată că poezia cere în aceeași măsură har și meșteșug și păstrează în ea suferința și revolta celor din a căror trudă s-a născut.',
+          'În concluzie, prin estetica urâtului și înnoirea limbajului poetic, „Testament” ilustrează modernismul interbelic. Poetul se vede pe sine ca pe o verigă între strămoșii robi și generațiile viitoare, cărora le lasă drept moștenire cartea.'
+        ]
+      }
+    ],
+    par: {
+      'R1.1': ['perioada interbelică și curentul: modernismul', '+2'],
+      'R1.2': ['trăsătura 1: estetica urâtului, dovedită în text', '+2'],
+      'R1.3': ['trăsătura 2: înnoirea limbajului, dovedită în text', '+2'],
+      'R2.1': ['tema: creația ca moștenire spirituală', '+2'],
+      'R2.2': ['imaginea 1 · cartea ca treaptă (strofa I)', '+2'],
+      'R2.3': ['imaginea 2 · sapa devenită condei (strofa a III-a)', '+2'],
+      'R3.1': ['elementul 1: titlul, cu relevanța lui', '+3'],
+      'R3.2': ['elementul 2: finalul, cu relevanța lui', '+3'],
+      'R3.3': ['încheierea (redactare)', '+1']
+    }
+  }
+};
