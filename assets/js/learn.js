@@ -1,4 +1,4 @@
-/* „Învață textul”: eseul de la clasă, învățat pe paragrafe.
+/* „Învață textul”: varianta de examen a eseului (sau eseul de la clasă, unde nu există una), învățată pe paragrafe.
    Metoda: întâi scheletul (ordinea paragrafelor și ce bifează fiecare), apoi fiecare paragraf în trepte:
    îl citești, dispar tot mai multe cuvinte, rămâne doar prima literă, apoi îl spui sau îl scrii din memorie.
    Un paragraf știut revine la repetat după 1, 2, 4, 7 și 14 zile (cutiile 1–5). */
@@ -17,12 +17,11 @@
   // Același cuvânt e ascuns mereu la aceeași treaptă, iar treapta următoare ascunde tot ce ascundea cea dinainte.
   const rnd = (s) => { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return ((h >>> 0) % 1000) / 1000; };
 
-  // Paragrafele de învățat; la varianta de examen, fără cele sărite.
+  // Paragrafele de învățat: varianta de examen, dacă eseul are una, altfel eseul de la clasă.
   function parts(e) {
     const ex = e.examen, out = [];
-    e.repere.forEach((r) => r.p.forEach((p, i) => {
+    (ex ? ex.repere : e.repere).forEach((r) => r.p.forEach((p, i) => {
       const k = `${r.r}.${i + 1}`;
-      if (ex && ex.skip[k]) return;
       out.push({ k, r: r.r, n: i + 1, txt: p.replace(/\{\{|\}\}/g, ''), note: (ex && ex.par[k]) || (e.note && e.note[k]) || null });
     }));
     return out;
@@ -75,7 +74,10 @@
     mount(box, e) {
       const id = box.dataset.learn;
       const P = parts(e);
-      const KEY = 'learn:' + id, UI = 'learn-ui:' + id;
+      // Varianta de examen e un text nou: progresul ei se ține separat, iar audio (înregistrat pe eseul de la clasă) nu i se potrivește.
+      const sfx = e.examen ? ':examen' : '';
+      const KEY = 'learn:' + id + sfx, UI = 'learn-ui:' + id + sfx;
+      const sound = !e.examen && S.audio;
       const ui = Object.assign({ k: P[0].k, mode: 'skel' }, S.store.get(UI, {}));
       if (!P.some((p) => p.k === ui.k)) ui.k = P[0].k;
       let hints = 0, shownSkel = {};
@@ -136,7 +138,7 @@
 
       function card() {
         const p = P.find((x) => x.k === ui.k);
-        const head = `<div class="lhead">${S.audio ? S.audio.btn(id, p.k) : ''}<b>${lbl(p)}</b>${p.note ? `<span class="lnote">${p.note[1] ? `<span class="pt">${p.note[1]}</span> ` : ''}${S.esc(p.note[0])}</span>` : ''}<span class="muted small">${words(p.txt).length} de cuvinte</span></div>`;
+        const head = `<div class="lhead">${sound ? sound.btn(id, p.k) : ''}<b>${lbl(p)}</b>${p.note ? `<span class="lnote">${p.note[1] ? `<span class="pt">${p.note[1]}</span> ` : ''}${S.esc(p.note[0])}</span>` : ''}<span class="muted small">${words(p.txt).length} de cuvinte</span></div>`;
         if (ui.mode === 'recall') {
           return `${head}<textarea class="paper-ta lta" id="l-ta" spellcheck="false" lang="ro" placeholder="Scrie paragraful din memorie. Sau spune-l cu voce tare și apasă „Am spus-o”."></textarea>
             <div class="lgrade"><button class="btn primary" data-check>Verifică ce am scris</button><button class="btn" data-said>Am spus-o cu voce tare</button></div>
@@ -147,7 +149,7 @@
           : ui.mode === 'first' ? 'Fiecare cuvânt a rămas doar cu prima literă. Spune paragraful întreg; apasă pe o literă dacă te blochezi.'
           : 'Spune paragraful cu voce tare, cu tot cu cuvintele ascunse. Apasă pe un spațiu gol doar dacă te blochezi.';
         return `${head}<p class="small muted" style="margin:0 0 8px">${tip}${ui.mode !== 'read' ? ` <span id="l-hints">${hints ? `Ai cerut ${hints} cuvinte.` : ''}</span>` : ''}</p>
-          <div class="essay lcard"><p data-ak="${id}|${p.k}">${body}</p></div>
+          <div class="essay lcard"><p${sound ? ` data-ak="${id}|${p.k}"` : ''}>${body}</p></div>
           ${ui.mode !== 'read' ? `<div class="lgrade"><span class="small muted">Cum a mers?</span>${gradeBtns()}</div><div id="l-res"></div>` : ''}`;
       }
       const gradeBtns = () => `<button class="btn sm" data-g="nu">Nu încă</button><button class="btn sm" data-g="aproape">Aproape</button><button class="btn sm primary" data-g="stiu">Știu</button>`;

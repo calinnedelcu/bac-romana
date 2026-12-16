@@ -3,7 +3,8 @@
 Vocea: Piper, `ro_RO-mihai-medium` (date CC0, depozit MIT), rulată local. Câte un fișier pe paragraf:
 `assets/audio/<eseu>/<R1-1>.mp3`, plus duratele în `assets/js/data/audio.js`.
 
-Dacă schimbi textul unui eseu în `assets/js/data/eseuri.js`, regenerează audio:
+Audio există doar pentru eseul de la clasă (`repere`); varianta de examen (`examen.repere`) e un text separat, fără audio.
+Dacă schimbi textul unui eseu de la clasă în `assets/js/data/eseuri.js`, regenerează audio:
 
 ```bash
 uv venv --python 3.11 venv-piper && VIRTUAL_ENV=venv-piper uv pip install piper-tts

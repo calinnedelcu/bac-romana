@@ -543,6 +543,23 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   .ap-n { order: -1; border-left: 0; padding: 0; display: flex; align-items: baseline; gap: 8px; }
   .ap-pt { display: inline-block; font-size: 1.3rem; margin: 0; }
 }
+/* Față în față: eseul de la clasă lângă varianta de examen, pe repere. Cât timp e vizibil, pagina ia toată lățimea. */
+.layout.sbs-on { grid-template-columns: minmax(0, 1fr); }
+.layout.sbs-on .rail { display: none; }
+.sbs-r .reper-h { margin-top: 26px; }
+.sbs-g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.sbs-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 4px 6px; font-size: .84rem; color: var(--muted); }
+.sbs-h b { color: var(--ink-2); font-weight: 700; }
+.sbs-c.ex .sbs-h b { color: var(--accent-ink); }
+.sbs .essay { padding: 14px 18px 14px 34px; font-size: .98rem; line-height: 1.75; }
+/* eseul vechi: gri, fără linia de margine a foii */
+.sbs-c:not(.ex) .essay { background: var(--sheet-2); color: var(--ink-2); padding-left: 18px; }
+.sbs-n { font: 600 1.08rem/1.2 var(--f-hand); color: var(--red); margin: .9rem 0 .1rem; }
+.sbs-n:first-child { margin-top: 0; }
+.sbs-n.free { color: var(--muted); }
+.sbs-n b { font-size: 1.25rem; font-weight: 700; }
+@media (max-width: 820px) { .sbs-g { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+
 /* ================= Audio (eseurile de la clasă) ================= */
 .ico.fill { fill: currentColor; stroke: none; }
 .essay [data-ak] { position: relative; }

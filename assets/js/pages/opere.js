@@ -36,7 +36,7 @@
           <span class="g">${GEN[o.gen]}</span>
           <span class="t">${S.esc(o.titlu)}</span>
           <span class="a">${S.esc(o.autor)}${o.an ? ` · ${S.esc(o.an)}` : ''}</span>
-          <span class="m"><span class="chip">${S.esc(o.specie.split(/[,(]/)[0].trim())}</span>${window.ESEURI && window.ESEURI[o.id] ? ` <span class="chip ok">${window.ESEURI[o.id].complet === false ? 'eseu de examen' : 'eseu complet'}</span>` : ''}</span>
+          <span class="m"><span class="chip">${S.esc(o.specie.split(/[,(]/)[0].trim())}</span>${window.ESEURI && window.ESEURI[o.id] ? ` <span class="chip ok">${window.ESEURI[o.id].examen ? 'eseu de examen' : 'eseu complet'}</span>` : ''}</span>
         </a>`).join('')}
       </div>
       ${ops.length ? '' : S.callout('info', '<p>Fișele se încarcă din fișierele de date. Dacă vezi mesajul acesta, lipsește un fișier din <code>assets/js/data</code>.</p>')}
@@ -134,34 +134,51 @@
     const bar = (keys, scope, t) => (S.audio ? S.audio.bar(id, keys, scope, t) : '');
     const allKeys = e.repere.flatMap((r) => r.p.map((_, i) => `${r.r}.${i + 1}`));
     const full = e.repere.map((r) => `${head(r)}<div class="essay">${r.p.map((x, i) => para(`${r.r}.${i + 1}`, x)).join('')}</div>`).join('');
-    const intro = `<p><strong>Eseul complet, pe cele trei repere</strong>, ${e.sursa || 'din materialele de la clasă'}. Are ${words} de cuvinte. Baremul punctează câte două lucruri pe fiecare reper: două trăsături, două imagini, două elemente de compoziție sau de limbaj.</p>`;
     const learn = { label: 'Învață textul', html: S.learn ? S.learn.html(id) : '' };
-    if (!e.examen) return `${corr}${S.tabs([{ label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }, learn])}`;
+    if (!e.examen) {
+      const intro = `<p><strong>Eseul complet, pe cele trei repere</strong>, ${e.sursa || 'din materialele de la clasă'}. Are ${words} de cuvinte. Baremul punctează câte două lucruri pe fiecare reper: două trăsături, două imagini, două elemente de compoziție sau de limbaj.</p>`;
+      return `${corr}${S.tabs([{ label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }, learn])}`;
+    }
 
-    // Varianta de examen: paragrafele de scris, cu rândul din barem pe margine; cele sărite, grupate și tăiate.
+    // Varianta de examen are textul ei, rescris după eseul de la clasă: fiecare paragraf, cu rândul din barem pe margine.
+    // Audio există doar pentru eseul de la clasă, deci aici nu apar butoane de ascultat.
     const ex = e.examen;
-    const kept = e.repere.flatMap((r) => r.p.filter((_, i) => !ex.skip[`${r.r}.${i + 1}`]));
-    const kw = S.words(kept.join(' ').replace(/[{}*]/g, ''));
+    const num = (n) => n.toLocaleString('ro-RO');
+    const kw = S.words(ex.repere.flatMap((r) => r.p).join(' ').replace(/[{}*]/g, ''));
+    const rw = (ps) => S.words(ps.join(' ').replace(/[{}*]/g, ''));
+    const note = (k) => ex.par[k] || ['', ''];
+    const exOf = (r) => (ex.repere.find((x) => x.r === r.r) || { p: [] }).p;
+    // complet: false = eseul de mai sus e o variantă veche, scurtată de pe o foaie, nu un eseu întreg de la clasă
+    const old = e.complet === false ? 'Varianta veche, de pe foaie' : 'Eseul de la clasă';
     const examHtml = `
       ${S.callout('tip', `<p>${f(ex.plan)}</p><ul class="small">${ex.deCe.map((x) => `<li>${f(x)}</li>`).join('')}</ul>
-        <p class="small">${kw === words ? `Are ${words} de cuvinte: scrii tot.` : `Varianta de examen are ${kw} de cuvinte (eseul complet: ${words}).`} Pe margine, cu roșu, e rândul din barem pe care îl bifează fiecare paragraf; cu gri, paragrafele care leagă textul, fără puncte separate.</p>`, 'Cum îl scrii la examen')}
-      ${bar(e.repere.flatMap((r) => r.p.map((_, i) => `${r.r}.${i + 1}`)).filter((k) => !ex.skip[k]), 'examen', 'Ascultă varianta de examen')}
-      ${e.repere.map((r) => {
-        const groups = [];
-        r.p.forEach((x, i) => {
-          const k = `${r.r}.${i + 1}`, s = ex.skip[k], g = groups[groups.length - 1];
-          if (s && g && g.skip === s) { g.ps.push(x); g.ks.push(k); } else groups.push({ k, skip: s, ps: [x], ks: [k] });
-        });
-        return `${head(r)}<div class="essay annot">${groups.map((g) => {
-          if (g.skip) return `<details class="ap-skip"><summary><span>${S.esc(g.skip)}</span><span class="chip">nu îl scrii</span></summary>${g.ps.map((x, j) => para(g.ks[j], x)).join('')}</details>`;
-          const [lbl, pt] = ex.par[g.k] || ['', ''];
-          return `<div class="ap"><div class="ap-t">${para(g.k, g.ps[0])}</div><div class="ap-n${pt ? '' : ' free'}">${pt ? `<span class="ap-pt">${pt}</span>` : ''}${S.esc(lbl)}</div></div>`;
-        }).join('')}</div>`;
-      }).join('')}`;
+        <p class="small">Are ${num(kw)} de cuvinte (${old.toLowerCase()}: ${num(words)}). Pe margine, cu roșu, e rândul din barem pe care îl bifează fiecare paragraf; cu gri, paragrafele care leagă textul, fără puncte separate. Ca să vezi ce s-a schimbat, deschide „Față în față”.</p>`, 'Cum îl scrii la examen')}
+      ${e.repere.map((r) => `${head(r)}<div class="essay annot">${exOf(r).map((x, i) => {
+        const [lbl, pt] = note(`${r.r}.${i + 1}`);
+        return `<div class="ap"><div class="ap-t"><p>${mark(x)}</p></div><div class="ap-n${pt ? '' : ' free'}">${pt ? `<span class="ap-pt">${pt}</span>` : ''}${S.esc(lbl)}</div></div>`;
+      }).join('')}</div>`).join('')}`;
+
+    // Față în față: pe fiecare reper, eseul de la clasă (stânga) lângă varianta de examen (dreapta).
+    const sbsHtml = `
+      <p class="small muted">Stânga: ${old.toLowerCase()}, ${num(words)} de cuvinte. Dreapta: varianta de examen, ${num(kw)} de cuvinte. Le compari reper cu reper: ce a rămas, ce s-a scos și ce s-a scris altfel.</p>
+      <div class="sbs">${e.repere.map((r) => `<section class="sbs-r">
+        <div class="reper-h"><h3>${RLBL[r.r] || r.r}</h3><span class="hand">6 p</span></div>
+        <div class="sbs-g">
+          <div class="sbs-c"><div class="sbs-h"><b>${old}</b><span>${num(rw(r.p))} de cuvinte</span></div>
+            <div class="essay">${r.p.map((x) => `<p>${mark(x)}</p>`).join('')}</div></div>
+          <div class="sbs-c ex"><div class="sbs-h"><b>Varianta de examen</b><span>${num(rw(exOf(r)))} de cuvinte</span></div>
+            <div class="essay">${exOf(r).map((x, i) => {
+              const [lbl, pt] = note(`${r.r}.${i + 1}`);
+              return `<div class="sbs-n${pt ? '' : ' free'}">${pt ? `<b>${pt}</b> ` : ''}${S.esc(lbl)}</div><p>${mark(x)}</p>`;
+            }).join('')}</div></div>
+        </div></section>`).join('')}</div>`;
+
+    const intro = `<p><strong>${old}, pe cele trei repere</strong>, ${e.sursa || 'din materialele de la clasă'}. Are ${num(words)} de cuvinte. La examen scrii varianta din primul tab: e mai scurtă și bifează baremul paragraf cu paragraf.</p>`;
     return `${corr}${S.tabs([
       { label: 'Varianta de examen', html: examHtml },
-      // complet: false = pe site e doar varianta de examen (textul întreg n-ar aduce nimic în plus)
-      ...(e.complet === false ? [] : [{ label: 'Eseul complet', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }]),
+      { label: 'Față în față', html: sbsHtml },
+      // complet: false = textul vechi se vede doar în „Față în față”
+      ...(e.complet === false ? [] : [{ label: 'Eseul de la clasă', html: S.callout('info', intro) + bar(allKeys, 'complet', 'Ascultă tot eseul') + full }]),
       learn
     ])}`;
   }
@@ -177,7 +194,7 @@
     const recall = S.store.get('recall', false);
     const tabs = [{ label: 'Particularități', html: partTab(o) }];
     const es = window.ESEURI && window.ESEURI[o.id];
-    if (es) tabs.push({ label: es.complet === false ? 'Eseul de examen' : 'Eseul complet', html: eseuTab(es, o.id) });
+    if (es) tabs.push({ label: es.examen ? 'Eseul de examen' : 'Eseul complet', html: eseuTab(es, o.id) });
     if (o.personaje && o.personaje.length) tabs.push({ label: 'Personaje', html: persTab(o) });
     if (o.relatii && o.relatii.length) tabs.push({ label: 'Relații', html: relTab(o) });
     if (o.citate && o.citate.length) tabs.push({ label: 'Citate', html: quotesTab(o) });
@@ -227,6 +244,10 @@
       const lb = root.querySelector('[data-learn]');
       if (lb && S.learn) S.learn.mount(lb, window.ESEURI[id]);
       if (S.audio) S.audio.sync();
+      // „Față în față” are nevoie de toată lățimea: cât timp e vizibil, pagina renunță la coloana din dreapta.
+      const lay = document.getElementById('layout');
+      const wide = () => lay.classList.toggle('sbs-on', [...root.querySelectorAll('.sbs')].some((x) => x.offsetParent));
+      root.querySelectorAll('[data-tabs]').forEach((t) => t.addEventListener('click', () => setTimeout(wide)));
       const b1 = root.querySelector('#tg-recall'), b2 = root.querySelector('#tg-known');
       if (!b1) return;
       b1.addEventListener('click', () => {
